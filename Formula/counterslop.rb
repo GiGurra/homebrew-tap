@@ -1,8 +1,8 @@
 class Counterslop < Formula
   desc "Browser parody shooter: game server and web client in one binary"
   homepage "https://github.com/GiGurra/counterslop"
-  url "https://github.com/GiGurra/counterslop/archive/refs/tags/v0.1.253.tar.gz"
-  sha256 "20b8b2cb9da44d71fac50f0a2cef3c6d090c095768f080378923481342bf641f"
+  url "https://github.com/GiGurra/counterslop/archive/refs/tags/v0.1.254.tar.gz"
+  sha256 "56808b132af460ab33b9df335b67b98b49ba2367d0bc679d310ace83f2275235"
   license "MIT"
   head "https://github.com/GiGurra/counterslop.git", branch: "main"
 
