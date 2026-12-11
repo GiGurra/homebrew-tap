@@ -5,19 +5,19 @@ class OhShitMeeting < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/GiGurra/oh-shit-meeting/releases/download/v0.0.32/oh-shit-meeting_darwin_arm64_v8.0.tar.gz"
-      sha256 "4225108bd25682fb7b5994dc17d52cd3036f5f77003de34999fb466817b3eb56"
+      url "https://github.com/GiGurra/oh-shit-meeting/releases/download/v0.0.33/oh-shit-meeting_darwin_arm64_v8.0.tar.gz"
+      sha256 "9cfb86a1db26dadae5345cf80e51ed3d3b0c200158817b7b6ff7dc713c9622bf"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/GiGurra/oh-shit-meeting/releases/download/v0.0.32/oh-shit-meeting_linux_amd64_v1.tar.gz"
-      sha256 "62b928b6a54c45bb43989db4876f0e2b72a0daadc846313cf4e1fd84bdf4513b"
+      url "https://github.com/GiGurra/oh-shit-meeting/releases/download/v0.0.33/oh-shit-meeting_linux_amd64_v1.tar.gz"
+      sha256 "fdee0308eec2c29286e31107448c1905d9be94c2fb8472fdca21be9d64a04f10"
     end
     on_arm do
-      url "https://github.com/GiGurra/oh-shit-meeting/releases/download/v0.0.32/oh-shit-meeting_linux_arm64_v8.0.tar.gz"
-      sha256 "307a147285cfde90175abc113d2e6b55cef396edb27f32ddffc4539d630f115e"
+      url "https://github.com/GiGurra/oh-shit-meeting/releases/download/v0.0.33/oh-shit-meeting_linux_arm64_v8.0.tar.gz"
+      sha256 "004a423279aa2475bad76cdec62170ea8651702fd9281551f90f684210a78d65"
     end
   end
 
